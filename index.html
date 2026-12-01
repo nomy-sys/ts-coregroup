@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="TSCore Group — Media, Digital, Culture. Create. Connect. Grow.">
+<meta property="og:title" content="TSCore Group — Create. Connect. Grow.">
+<meta property="og:description" content="Media • Digital • Culture. Un écosystème autour des artistes, des entreprises et des créateurs.">
+<meta property="og:type" content="website">
+<title>TSCore Group — Create. Connect. Grow.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090909'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='900' text-anchor='middle' fill='%23d6ad55'%3ETS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d6ad55;--gold2:#f1d58b;--muted:#aaa;--line:#302719;--line2:#211d16;--white:#f7f4ed;--header:72px;--radius:12px;--wa:#1fa855}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%}
+::selection{background:var(--gold);color:#100d07}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,92%);margin:auto}
+section[id],#contactForm{scroll-margin-top:calc(var(--header) + 4px)}
+
+/* ---------- Header ---------- */
+.top{position:sticky;top:0;z-index:30;background:#090909e6;border-bottom:1px solid #29231a;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .3s,background .3s}
+.top.scrolled{background:#090909f5;box-shadow:0 10px 30px #0008}
+.nav{height:var(--header);display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:2px;font-size:20px;white-space:nowrap}
+.brand span{color:var(--gold)}
+.links{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:600;color:#ddd;letter-spacing:.3px}
+.links a{position:relative;padding:6px 0;transition:color .2s}
+.links a:not(.nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.links a:hover,.links a.active{color:var(--gold)}
+.links a.active::after,.links a:hover::after{transform:scaleX(1)}
+.links .nav-cta{background:var(--gold);color:#100d07;padding:9px 16px;border-radius:6px;font-weight:800;letter-spacing:.5px;transition:background .2s,transform .2s}
+.links .nav-cta:hover{background:var(--gold2);color:#100d07;transform:translateY(-1px)}
+.nav-tools{display:flex;gap:8px;align-items:center}
+.lang{border:1px solid var(--gold);color:var(--gold);background:transparent;border-radius:30px;padding:0 14px;height:40px;min-width:48px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.lang:hover{background:var(--gold);color:#100d07}
+.menu{display:none;position:relative;width:44px;height:40px;background:none;border:1px solid #554324;border-radius:8px;cursor:pointer;padding:0}
+.menu span,.menu span::before,.menu span::after{position:absolute;left:50%;width:18px;height:2px;margin-left:-9px;background:var(--gold);border-radius:2px;transition:transform .25s,background .25s}
+.menu span{top:50%;margin-top:-1px}
+.menu span::before,.menu span::after{content:"";left:0;margin-left:0}
+.menu span::before{transform:translateY(-6px)}
+.menu span::after{transform:translateY(6px)}
+.menu[aria-expanded="true"] span{background:transparent}
+.menu[aria-expanded="true"] span::before{transform:rotate(45deg)}
+.menu[aria-expanded="true"] span::after{transform:rotate(-45deg)}
+
+/* ---------- Shared ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:700;text-transform:uppercase}
+.eyebrow::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:13px 22px;border-radius:6px;font:inherit;font-weight:800;font-size:13px;letter-spacing:.6px;border:1px solid var(--gold);cursor:pointer;text-align:center;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%);color:#100d07;box-shadow:0 8px 24px #d6ad5526}
+.primary:hover{box-shadow:0 12px 30px #d6ad5540}
+.secondary{color:var(--gold);background:transparent}
+.secondary:hover{background:#d6ad5514}
+.section{padding:96px 0;border-bottom:1px solid var(--line2)}
+.section h2{font-size:clamp(30px,5vw,50px);line-height:1.08;letter-spacing:-1px;margin:12px 0 18px}
+.sub{color:var(--muted);max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.card{position:relative;background:linear-gradient(145deg,#171717,#101010);border:1px solid #332a1b;padding:26px;border-radius:var(--radius);transition:border-color .3s,transform .3s,box-shadow .3s}
+.grid .card:hover{border-color:#6b5630;transform:translateY(-4px);box-shadow:0 18px 40px #0007}
+.grid .card::before{content:"";position:absolute;top:0;left:26px;right:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:opacity .3s}
+.grid .card:hover::before{opacity:1}
+.card .num,.num{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:700}
+.card h3{margin:10px 0;color:#f6e7c3;font-size:19px;line-height:1.3}
+.card p{color:#aaa;font-size:14px;margin-bottom:0}
+.price{color:var(--gold)!important;font-weight:800;font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.notice{font-size:12px;color:#999;margin-top:16px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:96px 0 0;background:radial-gradient(ellipse at 78% 30%,#5a431d66,transparent 45%),radial-gradient(ellipse at 10% 90%,#3a2b1233,transparent 40%),linear-gradient(135deg,#0a0a0a,#111 60%,#171109);border-bottom:1px solid var(--line)}
+.hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(#d6ad550d 1px,transparent 1px),linear-gradient(90deg,#d6ad550d 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(42px,8vw,92px);font-weight:900;line-height:.98;letter-spacing:-3px;margin:24px 0}
+.hero h1 em{font-style:normal;color:var(--gold);background:linear-gradient(100deg,var(--gold2),var(--gold) 50%,#b88a35);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lead{max-width:620px;color:#c5c0b6;font-size:18px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero-audience{margin:26px 0 0;color:#8f897d;font-size:13px;letter-spacing:.4px;display:flex;align-items:center;gap:10px}
+.hero-audience::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.hero-visual{position:relative;width:min(420px,100%);aspect-ratio:1;justify-self:center}
+.ring{position:absolute;border-radius:50%;border:1px solid #d6ad5533}
+.ring.r1{inset:0;border-style:dashed;border-color:#d6ad5540;animation:spin 60s linear infinite}
+.ring.r2{inset:14%;border-color:#d6ad5555}
+.ring.r3{inset:30%;border-color:#d6ad5580;background:radial-gradient(circle,#d6ad551f,transparent 70%)}
+.orbit{position:absolute;inset:14%;animation:spin 18s linear infinite}
+.orbit::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--gold2);box-shadow:0 0 18px var(--gold)}
+.orbit.o2{inset:0;animation-duration:32s;animation-direction:reverse}
+.orbit.o2::after{width:6px;height:6px;margin-left:-3px;top:-3px;opacity:.8}
+.core{position:absolute;inset:36%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#2a2214,#0d0d0d 70%);border:1px solid var(--gold);box-shadow:0 0 50px #d6ad5530,inset 0 0 30px #d6ad5518}
+.core strong{font-size:clamp(16px,2vw,22px);letter-spacing:2px;font-weight:900}
+.core small{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:700}
+.chip{position:absolute;padding:7px 13px;border:1px solid #5b4725;background:#0d0d0dd9;border-radius:30px;color:var(--gold);font-size:11px;letter-spacing:2.5px;font-weight:700;backdrop-filter:blur(6px)}
+.chip.c1{top:6%;left:50%;transform:translateX(-50%)}
+.chip.c2{bottom:14%;left:-2%}
+.chip.c3{bottom:14%;right:-2%}
+.pillars{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--line)}
+.pillar{display:flex;gap:16px;align-items:flex-start;padding:26px 24px 30px 0}
+.pillar+.pillar{padding-left:24px;border-left:1px solid var(--line)}
+.pillar-num{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:2px;padding-top:3px}
+.pillar strong{display:block;letter-spacing:3px;font-size:14px}
+.pillar p{margin:4px 0 0;color:#9b958a;font-size:14px}
+
+/* ---------- Ticker ---------- */
+.ticker{overflow:hidden;padding:16px 0;border-bottom:1px solid var(--line);background:#0c0b09;color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:600}
+.ticker-track{display:flex;width:max-content;animation:marquee 34s linear infinite}
+.ticker-group{display:flex;flex-shrink:0;gap:28px;padding-right:28px;white-space:nowrap}
+.ticker-group i{font-style:normal;color:#6b5630}
+
+/* ---------- About ---------- */
+.about{background:radial-gradient(ellipse at 90% 10%,#2a20101f,transparent 50%)}
+.about-top{align-items:center}
+.vision-quote{margin:28px 0 0;padding:22px 24px;border-left:2px solid var(--gold);background:linear-gradient(90deg,#d6ad5512,transparent);border-radius:0 10px 10px 0}
+.vision-quote span{display:block;color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+.vision-quote p{margin:6px 0 0;font-size:clamp(17px,2vw,20px);line-height:1.45;color:#f3ead6;font-weight:600}
+.about-cta{margin-top:28px}
+.ecosystem{position:relative;padding:28px;border:1px solid #332a1b;border-radius:16px;background:linear-gradient(160deg,#151310,#0d0d0d)}
+.eco-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:700}
+.eco-head b{color:#5b4725;font-weight:700}
+.eco-list{position:relative;display:grid;gap:14px}
+.eco-list::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;width:1px;background:linear-gradient(var(--gold),#d6ad5522)}
+.eco-item{position:relative;display:flex;gap:16px;align-items:flex-start;padding:16px;border:1px solid #2a2318;border-radius:10px;background:#0e0e0ecc;transition:border-color .3s}
+.eco-item:hover{border-color:#6b5630}
+.eco-icon{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;margin-left:-4px;border-radius:50%;border:1px solid var(--gold);background:#141008;color:var(--gold)}
+.eco-icon svg{width:16px;height:16px}
+.eco-item h3{margin:0;font-size:16px;color:#f6e7c3}
+.eco-item p{margin:3px 0 0;font-size:14px;color:#9b958a}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.value{padding:22px;border:1px solid #2a2318;border-top:2px solid var(--gold);background:linear-gradient(180deg,#14110c,#0e0e0e);border-radius:0 0 10px 10px}
+.value .num{display:block;margin-bottom:8px;color:#8a6d33}
+.value strong{letter-spacing:2px;font-size:14px}
+.value .sub{margin:6px 0 0;font-size:14px}
+
+/* ---------- Artists / forms ---------- */
+.artist-banner{padding:34px;border:1px solid var(--gold);background:radial-gradient(circle at 85% 20%,#80602b44,transparent 40%),#111;border-radius:var(--radius)}
+.artist-banner .sub{margin-top:0}
+.tag{display:inline-block;border:1px solid #5b4725;color:var(--gold);padding:5px 11px;border-radius:20px;font-size:11px;letter-spacing:1px;margin:3px}
+.form{display:grid;gap:14px;margin-top:22px}
+.form.cols{grid-template-columns:1fr 1fr;gap:16px 18px}
+.form.cols .full{grid-column:1/-1}
+.form h3{margin:0 0 4px}
+.form label{display:block;font-size:13px;color:#d7c9a9;font-weight:600}
+.form label>span{display:block;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;min-height:48px;padding:12px 14px;background:#0b0b0b;border:1px solid #453923;border-radius:6px;color:white;font:inherit;font-size:16px;font-weight:400;transition:border-color .2s,box-shadow .2s}
+.form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px #d6ad5526}
+.form textarea{min-height:120px;resize:vertical}
+.form ::placeholder{color:#6f6a60}
+.form small{color:#999;font-size:12px}
+.form .check{display:flex;gap:12px;align-items:flex-start;font-weight:500;line-height:1.5}
+.form .check input{flex:0 0 auto;width:20px;min-height:0;height:20px;margin:1px 0 0;accent-color:var(--gold)}
+.form .check span{margin:0}
+.form-card{margin-top:24px}
+
+/* ---------- News / collab / contact ---------- */
+.news-placeholder{border:1px dashed #69532d;padding:24px;border-radius:var(--radius);color:#bbb;background:#0d0d0d;transition:border-color .3s}
+.news-placeholder:hover{border-color:var(--gold)}
+.news-placeholder h3{margin:10px 0 6px;color:#f6e7c3;font-size:18px}
+.news-placeholder p{margin:0;color:#9b958a;font-size:14px}
+.collab .card .btn{margin-top:20px}
+.contact-box{margin-top:28px;padding:22px;border:1px solid #2a2318;border-radius:var(--radius);background:#0e0e0e}
+.contact-box p{margin:0 0 16px}
+.contact-box strong{color:var(--gold);letter-spacing:1px}
+.contact-box .phone{font-size:20px;font-weight:700;letter-spacing:.5px}
+
+/* ---------- Footer ---------- */
+.footer{padding:56px 0 40px;color:#999;font-size:13px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:start}
+.footer strong{color:var(--gold)}
+.footer p{margin:6px 0}
+.footer-tag{color:var(--white);letter-spacing:3px;font-weight:700}
+.footer-links{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.footer-links a{color:#bbb;padding:4px 0}
+.footer-links a:hover{color:var(--gold)}
+.footer-bottom{margin-top:32px;padding-top:20px;border-top:1px solid var(--line2)}
+
+/* ---------- Floating WhatsApp ---------- */
+.whatsapp{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:20;display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 18px 0 15px;background:var(--wa);color:white;border-radius:30px;font-weight:800;font-size:14px;box-shadow:0 6px 24px #000a,0 0 0 4px #1fa85526;transition:opacity .3s,transform .3s,visibility .3s}
+.whatsapp svg{width:22px;height:22px;flex:0 0 auto}
+.whatsapp:hover{transform:translateY(-2px)}
+.whatsapp.is-hidden{opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);pointer-events:none}
+
+/* ---------- Reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}.ticker-track{width:auto;justify-content:center}.ticker-group[aria-hidden]{display:none}.ticker-group{flex-wrap:wrap;justify-content:center;white-space:normal}}
+
+/* ---------- Tablet ---------- */
+@media(max-width:960px){
+  .menu{display:block}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 4% 22px;background:#0b0b0bfa;border-bottom:1px solid var(--line);box-shadow:0 20px 40px #000b;max-height:calc(100vh - var(--header));overflow-y:auto;font-size:16px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+  .links.open{visibility:visible;opacity:1;transform:none}
+  .links a{padding:14px 2px;border-bottom:1px solid #1e1a13}
+  .links a:not(.nav-cta)::after{display:none}
+  .links .nav-cta{margin-top:16px;padding:14px;text-align:center;border-bottom:0}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:36px}
+  .values{grid-template-columns:1fr 1fr}
+  .section{padding:76px 0}
+}
+
+/* ---------- Phones (Android) ---------- */
+@media(max-width:640px){
+  :root{--header:64px}
+  .brand{font-size:17px;letter-spacing:1.5px}
+  .hero{padding-top:56px}
+  .hero h1{letter-spacing:-2px;margin:18px 0}
+  .lead{font-size:16px}
+  .actions{flex-direction:column;margin-top:26px}
+  .actions .btn{width:100%}
+  .pillars{grid-template-columns:1fr;margin-top:44px}
+  .pillar,.pillar+.pillar{padding:18px 0;border-left:0}
+  .pillar+.pillar{border-top:1px solid var(--line)}
+  .section{padding:60px 0}
+  .section h2{letter-spacing:-.5px}
+  .sub{font-size:15px}
+  .grid{grid-template-columns:1fr;gap:14px;margin-top:28px}
+  .card{padding:22px}
+  .artist-banner{padding:22px}
+  .ecosystem{padding:20px}
+  .values{grid-template-columns:1fr;margin-top:36px;gap:12px}
+  .form.cols{grid-template-columns:1fr}
+  .form .btn{width:100%}
+  .collab .card .btn,.contact-box .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .whatsapp{width:54px;height:54px;padding:0;justify-content:center;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}
+  .whatsapp .wa-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .whatsapp svg{width:26px;height:26px}
+  .footer{padding-bottom:calc(40px + 70px)}
+}
+@media(max-width:360px){.brand{font-size:15px;letter-spacing:1px}.lang{padding:0 10px;min-width:44px}.hero h1{font-size:40px}}
+</style>
+</head>
+<body>
+<header class="top" id="siteHeader"><div class="wrap nav">
+<a class="brand" href="#home">TSCORE<span>GROUP</span></a>
+<nav class="links" id="navlinks" aria-label="Navigation">
+<a href="#about" data-fr="À propos" data-en="About">À propos</a>
+<a href="#services" data-fr="Services" data-en="Services">Services</a>
+<a href="#artists" data-fr="Artistes" data-en="Artists">Artistes</a>
+<a href="#news" data-fr="Actualités" data-en="News">Actualités</a>
+<a href="#collab" data-fr="Collaborations" data-en="Partnerships">Collaborations</a>
+<a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+<a class="nav-cta" href="#contactForm" data-fr="DEMANDER UN DEVIS" data-en="REQUEST A QUOTE">DEMANDER UN DEVIS</a>
+</nav>
+<div class="nav-tools"><button class="lang" id="langBtn" type="button" aria-label="Switch to English">EN</button><button class="menu" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navlinks"><span></span></button></div>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-grid-bg" aria-hidden="true"></div>
+<div class="wrap hero-inner">
+<div class="hero-copy">
+<div class="eyebrow">MEDIA • DIGITAL • CULTURE</div>
+<h1>CREATE.<br><em>CONNECT.</em><br>GROW.</h1>
+<p class="lead" data-fr="TSCore Group est une plateforme indépendante dédiée à la créativité, à la communication digitale, à la culture et à la mise en valeur des talents et des initiatives." data-en="TSCore Group is an independent platform dedicated to creativity, digital communication, culture, and showcasing talent and initiatives.">TSCore Group est une plateforme indépendante dédiée à la créativité, à la communication digitale, à la culture et à la mise en valeur des talents et des initiatives.</p>
+<div class="actions"><a class="btn primary" href="#services" data-fr="DÉCOUVRIR NOS SERVICES" data-en="EXPLORE OUR SERVICES">DÉCOUVRIR NOS SERVICES</a><a class="btn secondary" href="#contact" data-fr="TRAVAILLONS ENSEMBLE" data-en="LET'S WORK TOGETHER">TRAVAILLONS ENSEMBLE</a></div>
+<p class="hero-audience" data-fr="Pour les artistes, les entreprises et les créateurs." data-en="For artists, businesses and creators.">Pour les artistes, les entreprises et les créateurs.</p>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+<div class="orbit"></div><div class="orbit o2"></div>
+<div class="core"><strong>TSCORE</strong><small>GROUP</small></div>
+<span class="chip c1">MEDIA</span><span class="chip c2">DIGITAL</span><span class="chip c3">CULTURE</span>
+</div>
+</div>
+<div class="wrap"><div class="pillars">
+<div class="pillar"><span class="pillar-num">01</span><div><strong>MEDIA</strong><p data-fr="Information, contenus et newsroom." data-en="Information, content and newsroom.">Information, contenus et newsroom.</p></div></div>
+<div class="pillar"><span class="pillar-num">02</span><div><strong>DIGITAL</strong><p data-fr="Design, vidéo, web et marketing." data-en="Design, video, web and marketing.">Design, vidéo, web et marketing.</p></div></div>
+<div class="pillar"><span class="pillar-num">03</span><div><strong>CULTURE</strong><p data-fr="Artistes, talents et collaborations." data-en="Artists, talent and collaborations.">Artistes, talents et collaborations.</p></div></div>
+</div></div>
+</section>
+<div class="ticker" role="img" aria-label="Media, Digital, Culture, Creativity, Opportunity"><div class="ticker-track">
+<div class="ticker-group"><span>MEDIA</span><i>•</i><span>DIGITAL</span><i>•</i><span>CULTURE</span><i>•</i><span>CREATIVITY</span><i>•</i><span>OPPORTUNITY</span><i>•</i></div>
+<div class="ticker-group" aria-hidden="true"><span>MEDIA</span><i>•</i><span>DIGITAL</span><i>•</i><span>CULTURE</span><i>•</i><span>CREATIVITY</span><i>•</i><span>OPPORTUNITY</span><i>•</i></div>
+</div></div>
+
+<section class="section about" id="about"><div class="wrap">
+<div class="split about-top">
+<div class="reveal">
+<div class="eyebrow" data-fr="QUI SOMMES-NOUS" data-en="WHO WE ARE">QUI SOMMES-NOUS</div>
+<h2 data-fr="Une ambition. Un écosystème." data-en="One ambition. An ecosystem.">Une ambition. Un écosystème.</h2>
+<p class="sub" data-fr="Né d'une ambition entrepreneuriale, TSCore Group construit un espace où créativité, information, communication et opportunités se rencontrent. Le projet se développe progressivement autour des artistes, des entreprises et des créateurs." data-en="Born from an entrepreneurial ambition, TSCore Group is building a space where creativity, information, communication and opportunity meet. The project is growing around artists, businesses and creators.">Né d'une ambition entrepreneuriale, TSCore Group construit un espace où créativité, information, communication et opportunités se rencontrent. Le projet se développe progressivement autour des artistes, des entreprises et des créateurs.</p>
+<blockquote class="vision-quote"><span data-fr="Notre vision" data-en="Our vision">Notre vision</span><p data-fr="Construire un écosystème autour des artistes, des entreprises et des créateurs." data-en="Building an ecosystem around artists, businesses and creators.">Construire un écosystème autour des artistes, des entreprises et des créateurs.</p></blockquote>
+<a class="btn secondary about-cta" href="#services" data-fr="VOIR CE QUE NOUS FAISONS →" data-en="SEE WHAT WE DO →">VOIR CE QUE NOUS FAISONS →</a>
+</div>
+<div class="ecosystem reveal">
+<div class="eco-head"><span data-fr="L'ÉCOSYSTÈME TSCORE" data-en="THE TSCORE ECOSYSTEM">L'ÉCOSYSTÈME TSCORE</span><b>CREATE. CONNECT. GROW.</b></div>
+<div class="eco-list">
+<div class="eco-item"><span class="eco-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div><h3 data-fr="Artistes" data-en="Artists">Artistes</h3><p data-fr="Visibilité, contenus promotionnels et mise en valeur des talents." data-en="Visibility, promotional content and talent showcasing.">Visibilité, contenus promotionnels et mise en valeur des talents.</p></div></div>
+<div class="eco-item"><span class="eco-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><div><h3 data-fr="Entreprises" data-en="Businesses">Entreprises</h3><p data-fr="Communication digitale, visuels et solutions web." data-en="Digital communication, visuals and web solutions.">Communication digitale, visuels et solutions web.</p></div></div>
+<div class="eco-item"><span class="eco-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span><div><h3 data-fr="Créateurs" data-en="Creators">Créateurs</h3><p data-fr="Accompagnement, collaborations et opportunités." data-en="Support, collaborations and opportunities.">Accompagnement, collaborations et opportunités.</p></div></div>
+</div>
+</div>
+</div>
+<div class="values">
+<div class="value reveal"><span class="num">01</span><strong>MISSION</strong><p class="sub" data-fr="Informer, valoriser, connecter et accompagner." data-en="Inform, showcase, connect and support.">Informer, valoriser, connecter et accompagner.</p></div>
+<div class="value reveal"><span class="num">02</span><strong>VISION</strong><p class="sub" data-fr="Construire un écosystème créatif et entrepreneurial." data-en="Build a creative and entrepreneurial ecosystem.">Construire un écosystème créatif et entrepreneurial.</p></div>
+<div class="value reveal"><span class="num">03</span><strong data-fr="CRÉATIVITÉ" data-en="CREATIVITY">CRÉATIVITÉ</strong><p class="sub" data-fr="Donner forme aux idées." data-en="Give ideas a shape.">Donner forme aux idées.</p></div>
+<div class="value reveal"><span class="num">04</span><strong data-fr="CONNEXION" data-en="CONNECTION">CONNEXION</strong><p class="sub" data-fr="Créer des liens et des opportunités." data-en="Create connections and opportunities.">Créer des liens et des opportunités.</p></div>
+</div>
+</div></section>
+
+<section class="section" id="services"><div class="wrap"><div class="reveal"><div class="eyebrow" data-fr="CE QUE NOUS FAISONS" data-en="WHAT WE DO">CE QUE NOUS FAISONS</div><h2 data-fr="Nos services" data-en="Our services">Nos services</h2><p class="sub" data-fr="Des solutions créatives et digitales adaptées aux besoins des marques, artistes et porteurs de projets." data-en="Creative and digital solutions tailored to brands, artists and project owners.">Des solutions créatives et digitales adaptées aux besoins des marques, artistes et porteurs de projets.</p></div>
+<div class="grid">
+<article class="card reveal"><span class="num">01 / DESIGN</span><h3>Graphic Design</h3><p data-fr="Affiches, flyers, visuels pour réseaux sociaux et identités visuelles simples." data-en="Posters, flyers, social media visuals and simple visual identities.">Affiches, flyers, visuels pour réseaux sociaux et identités visuelles simples.</p><p class="price" data-fr="À partir de 2 000 FCFA" data-en="From 2,000 FCFA">À partir de 2 000 FCFA</p></article>
+<article class="card reveal"><span class="num">02 / VIDEO</span><h3>Video Production</h3><p data-fr="Montage de vidéos courtes, teasers, Reels et TikTok." data-en="Short-form editing, teasers, Reels and TikTok videos.">Montage de vidéos courtes, teasers, Reels et TikTok.</p><p class="price" data-fr="À partir de 3 000 FCFA" data-en="From 3,000 FCFA">À partir de 3 000 FCFA</p></article>
+<article class="card reveal"><span class="num">03 / DIGITAL</span><h3>Digital Marketing</h3><p data-fr="Conseil en communication, calendrier éditorial et contenus pour les réseaux." data-en="Communication advice, editorial calendars and social media content.">Conseil en communication, calendrier éditorial et contenus pour les réseaux.</p><p class="price" data-fr="Sur devis" data-en="Custom quote">Sur devis</p></article>
+<article class="card reveal"><span class="num">04 / ARTISTS</span><h3>Artist Promotion</h3><p data-fr="Présentation d'artistes, visuels de sorties et contenus promotionnels." data-en="Artist features, release artwork and promotional content.">Présentation d'artistes, visuels de sorties et contenus promotionnels.</p><p class="price" data-fr="Sur devis" data-en="Custom quote">Sur devis</p></article>
+<article class="card reveal"><span class="num">05 / WEB</span><h3>Web &amp; Digital Solutions</h3><p data-fr="Pages de présentation, sites vitrines et conseils digitaux." data-en="Landing pages, showcase websites and digital guidance.">Pages de présentation, sites vitrines et conseils digitaux.</p><p class="price" data-fr="Sur devis" data-en="Custom quote">Sur devis</p></article>
+<article class="card reveal"><span class="num">06 / PARTNERSHIPS</span><h3>Creative Partnerships</h3><p data-fr="Collaborations créatives et projets avec artistes, marques et entrepreneurs." data-en="Creative collaborations and projects with artists, brands and entrepreneurs.">Collaborations créatives et projets avec artistes, marques et entrepreneurs.</p><p class="price" data-fr="Sur proposition" data-en="By proposal">Sur proposition</p></article>
+</div><p class="notice" data-fr="Tarifs indicatifs de lancement. Le prix final dépend du besoin, du délai et de la complexité. Aucun résultat commercial ou nombre de vues n'est garanti." data-en="Introductory indicative prices. Final pricing depends on scope, deadline and complexity. No commercial result or view count is guaranteed.">Tarifs indicatifs de lancement. Le prix final dépend du besoin, du délai et de la complexité. Aucun résultat commercial ou nombre de vues n'est garanti.</p></div></section>
+
+<section class="section" id="artists"><div class="wrap"><div class="reveal"><div class="eyebrow">TSCORE ARTIST PLATFORM</div><h2 data-fr="Chaque talent a une histoire." data-en="Every talent has a story.">Chaque talent a une histoire.</h2></div>
+<div class="artist-banner reveal"><p class="sub" data-fr="Artistes indépendants, rappeurs, chanteurs, beatmakers et musiciens : soumettez gratuitement votre profil pour examen éditorial. Les candidatures sont étudiées par TSCore Group ; la soumission ne garantit pas une sélection ni une publication." data-en="Independent artists, rappers, singers, beatmakers and musicians: submit your profile for free editorial consideration. Applications are reviewed by TSCore Group; submission does not guarantee selection or publication.">Artistes indépendants, rappeurs, chanteurs, beatmakers et musiciens : soumettez gratuitement votre profil pour examen éditorial. Les candidatures sont étudiées par TSCore Group ; la soumission ne garantit pas une sélection ni une publication.</p><span class="tag">RAP / HIP-HOP</span><span class="tag">AFROBEAT</span><span class="tag">R&amp;B</span><span class="tag">GOSPEL</span><span class="tag">MUSIC</span></div>
+<form class="form cols card form-card" id="artistForm">
+<h3 class="full" data-fr="CANDIDATURE ARTISTE" data-en="ARTIST APPLICATION">CANDIDATURE ARTISTE</h3>
+<label><span data-fr="Nom d'artiste" data-en="Artist name">Nom d'artiste</span><input name="name" required placeholder="Nom de scène" data-fr-ph="Nom de scène" data-en-ph="Stage name" autocomplete="nickname"></label>
+<label><span data-fr="Style musical" data-en="Genre">Style musical</span><select name="genre"><option value="Rap / Hip-hop">Rap / Hip-hop</option><option value="Afrobeat">Afrobeat</option><option value="R&amp;B / Soul">R&amp;B / Soul</option><option value="Gospel">Gospel</option><option value="Pop">Pop</option><option value="Musique traditionnelle" data-fr="Musique traditionnelle" data-en="Traditional music">Musique traditionnelle</option><option value="Autre" data-fr="Autre" data-en="Other">Autre</option></select></label>
+<label><span data-fr="Ville" data-en="City">Ville</span><input name="city" placeholder="Brazzaville" autocomplete="address-level2"></label>
+<label><span data-fr="Liens musicaux" data-en="Music links">Liens musicaux</span><input name="links" placeholder="YouTube, TikTok, Instagram..."></label>
+<label class="full"><span data-fr="Présente ton univers" data-en="Tell us about yourself">Présente ton univers</span><textarea name="bio" required placeholder="Ton parcours, ton univers, tes projets..." data-fr-ph="Ton parcours, ton univers, tes projets..." data-en-ph="Your journey, your world, your projects..."></textarea></label>
+<label class="check full"><input type="checkbox" required><span data-fr="J'accepte que ces informations soient utilisées pour examiner ma candidature." data-en="I agree that this information may be used to review my application.">J'accepte que ces informations soient utilisées pour examiner ma candidature.</span></label>
+<div class="full"><button class="btn primary" type="submit" data-fr="ENVOYER MA CANDIDATURE VIA WHATSAPP" data-en="SEND MY APPLICATION VIA WHATSAPP">ENVOYER MA CANDIDATURE VIA WHATSAPP</button></div>
+</form></div></section>
+
+<section class="section" id="news"><div class="wrap"><div class="reveal"><div class="eyebrow">TSCORE NEWSROOM</div><h2 data-fr="Actualités &amp; culture" data-en="News &amp; culture">Actualités &amp; culture</h2><p class="sub" data-fr="Un espace dédié à la musique, la culture, au business, à la technologie et aux actualités africaines et internationales." data-en="A space dedicated to music, culture, business, technology and African and international news.">Un espace dédié à la musique, la culture, au business, à la technologie et aux actualités africaines et internationales.</p></div><div class="grid"><div class="news-placeholder reveal"><span class="num">MUSIC &amp; CULTURE</span><h3 data-fr="Bientôt dans la newsroom" data-en="Coming soon to the newsroom">Bientôt dans la newsroom</h3><p data-fr="Portraits, sorties musicales et découvertes artistiques." data-en="Artist profiles, music releases and discoveries.">Portraits, sorties musicales et découvertes artistiques.</p></div><div class="news-placeholder reveal"><span class="num">BUSINESS &amp; TECH</span><h3 data-fr="Bientôt dans la newsroom" data-en="Coming soon to the newsroom">Bientôt dans la newsroom</h3><p data-fr="Entrepreneuriat, innovations et initiatives." data-en="Entrepreneurship, innovation and initiatives.">Entrepreneuriat, innovations et initiatives.</p></div><div class="news-placeholder reveal"><span class="num">AFRICA &amp; WORLD</span><h3 data-fr="Bientôt dans la newsroom" data-en="Coming soon to the newsroom">Bientôt dans la newsroom</h3><p data-fr="Actualités vérifiées et sujets de société." data-en="Verified news and social topics.">Actualités vérifiées et sujets de société.</p></div></div><p class="notice" data-fr="Les emplacements ci-dessus sont des rubriques de lancement, pas des articles publiés. Les articles seront datés et sourcés." data-en="These are launch categories, not published articles. Articles will be dated and sourced.">Les emplacements ci-dessus sont des rubriques de lancement, pas des articles publiés. Les articles seront datés et sourcés.</p></div></section>
+
+<section class="section collab" id="collab"><div class="wrap split"><div class="reveal"><div class="eyebrow" data-fr="CONSTRUISONS ENSEMBLE" data-en="LET'S BUILD TOGETHER">CONSTRUISONS ENSEMBLE</div><h2 data-fr="Les bonnes idées grandissent ensemble." data-en="Great ideas grow together.">Les bonnes idées grandissent ensemble.</h2><p class="sub" data-fr="TSCore Group est ouvert aux propositions de partenariats, projets créatifs, collaborations médias et initiatives entrepreneuriales." data-en="TSCore Group welcomes partnership proposals, creative projects, media collaborations and entrepreneurial initiatives.">TSCore Group est ouvert aux propositions de partenariats, projets créatifs, collaborations médias et initiatives entrepreneuriales.</p></div><div class="card reveal"><h3>COLLABORATE WITH TSCORE</h3><p data-fr="Présente ton idée et voyons ensemble comment avancer." data-en="Share your idea and let's explore how to move forward together.">Présente ton idée et voyons ensemble comment avancer.</p><a class="btn secondary" href="#contact" data-fr="PROPOSER UNE COLLABORATION" data-en="PROPOSE A PARTNERSHIP">PROPOSER UNE COLLABORATION</a></div></div></section>
+
+<section class="section" id="contact"><div class="wrap split"><div class="reveal"><div class="eyebrow">GET IN TOUCH</div><h2 data-fr="Parlons de ton projet." data-en="Let's talk about your project.">Parlons de ton projet.</h2><p class="sub" data-fr="Pour une commande, une question ou un partenariat, contacte directement TSCore Group." data-en="For an order, a question or a partnership, contact TSCore Group directly.">Pour une commande, une question ou un partenariat, contacte directement TSCore Group.</p>
+<div class="contact-box"><p><strong>WhatsApp</strong><br><a class="phone" href="https://wa.me/242064559939" target="_blank" rel="noopener">+242 06 455 99 39</a></p><a class="btn primary" href="https://wa.me/242064559939" target="_blank" rel="noopener" data-fr="OUVRIR WHATSAPP" data-en="OPEN WHATSAPP">OUVRIR WHATSAPP</a></div></div>
+<form class="form card reveal" id="contactForm"><h3 data-fr="DEMANDE DE DEVIS" data-en="REQUEST A QUOTE">DEMANDE DE DEVIS</h3>
+<label><span data-fr="Nom" data-en="Name">Nom</span><input name="name" required placeholder="Ton nom" data-fr-ph="Ton nom" data-en-ph="Your name" autocomplete="name"></label>
+<label><span data-fr="Type de client" data-en="Client type">Type de client</span><select name="client"><option value="Entreprise ou commerce" data-fr="Entreprise ou commerce" data-en="Business or shop">Entreprise ou commerce</option><option value="Artiste ou musicien" data-fr="Artiste ou musicien" data-en="Artist or musician">Artiste ou musicien</option><option value="Entrepreneur">Entrepreneur</option><option value="Créateur de contenu" data-fr="Créateur de contenu" data-en="Content creator">Créateur de contenu</option><option value="Particulier" data-fr="Particulier" data-en="Individual">Particulier</option></select></label>
+<label><span data-fr="Service recherché" data-en="Service needed">Service recherché</span><select name="service"><option value="Création graphique" data-fr="Création graphique" data-en="Graphic design">Création graphique</option><option value="Montage vidéo" data-fr="Montage vidéo" data-en="Video editing">Montage vidéo</option><option value="Marketing digital" data-fr="Marketing digital" data-en="Digital marketing">Marketing digital</option><option value="Promotion artistique" data-fr="Promotion artistique" data-en="Artist promotion">Promotion artistique</option><option value="Création de site web" data-fr="Création de site web" data-en="Website creation">Création de site web</option><option value="Collaboration" data-fr="Collaboration" data-en="Partnership">Collaboration</option><option value="Autre demande" data-fr="Autre demande" data-en="Other request">Autre demande</option></select></label>
+<label><span data-fr="Budget estimé" data-en="Estimated budget">Budget estimé</span><select name="budget"><option value="Moins de 5 000 FCFA" data-fr="Moins de 5 000 FCFA" data-en="Under 5,000 FCFA">Moins de 5 000 FCFA</option><option value="5 000 à 15 000 FCFA" data-fr="5 000 à 15 000 FCFA" data-en="5,000 to 15,000 FCFA">5 000 à 15 000 FCFA</option><option value="15 000 à 50 000 FCFA" data-fr="15 000 à 50 000 FCFA" data-en="15,000 to 50,000 FCFA">15 000 à 50 000 FCFA</option><option value="Plus de 50 000 FCFA" data-fr="Plus de 50 000 FCFA" data-en="Over 50,000 FCFA">Plus de 50 000 FCFA</option><option value="À définir" data-fr="À définir" data-en="To be defined">À définir</option></select></label>
+<label><span data-fr="Décris ton besoin" data-en="Describe your project">Décris ton besoin</span><textarea name="details" required placeholder="Explique-nous ton projet..." data-fr-ph="Explique-nous ton projet..." data-en-ph="Tell us about your project..."></textarea></label>
+<button class="btn primary" type="submit" data-fr="ENVOYER SUR WHATSAPP" data-en="SEND VIA WHATSAPP">ENVOYER SUR WHATSAPP</button><small data-fr="Le formulaire prépare un message WhatsApp. Tu devras confirmer l'envoi dans WhatsApp." data-en="The form prepares a WhatsApp message. You must confirm sending in WhatsApp.">Le formulaire prépare un message WhatsApp. Tu devras confirmer l'envoi dans WhatsApp.</small></form></div></section>
+</main>
+<footer class="footer" id="siteFooter"><div class="wrap">
+<div class="footer-grid">
+<div><div class="brand">TSCORE<span>GROUP</span></div><p class="footer-tag">CREATE. CONNECT. GROW.</p><p>MEDIA • DIGITAL • CULTURE</p></div>
+<nav class="footer-links" aria-label="Footer">
+<a href="#about" data-fr="À propos" data-en="About">À propos</a>
+<a href="#services" data-fr="Services" data-en="Services">Services</a>
+<a href="#artists" data-fr="Artistes" data-en="Artists">Artistes</a>
+<a href="#news" data-fr="Actualités" data-en="News">Actualités</a>
+<a href="#collab" data-fr="Collaborations" data-en="Partnerships">Collaborations</a>
+<a href="https://wa.me/242064559939" target="_blank" rel="noopener">WhatsApp ↗</a>
+</nav>
+</div>
+<div class="footer-bottom"><p>© <span id="year"></span> TSCore Group. <span data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></p><p class="notice" data-fr="Projet indépendant en développement. Les services et rubriques sont présentés à titre de lancement." data-en="Independent project in development. Services and sections are presented as a launch offering.">Projet indépendant en développement. Les services et rubriques sont présentés à titre de lancement.</p></div>
+</div></footer>
+<a class="whatsapp" id="waFab" href="https://wa.me/242064559939" target="_blank" rel="noopener" aria-label="WhatsApp TSCore Group"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span class="wa-label">WhatsApp</span></a>
+<script>
+const phone="242064559939";
+const fab=document.getElementById("waFab");
+const zones=new Set();let typing=false,scrollingDown=false,lastY=window.scrollY,idle;
+/* Formulaires : préparent un message WhatsApp (fonctionnement inchangé) */
+function sendForm(form,title){const data=new FormData(form);let msg=encodeURIComponent("*TSCORE GROUP — "+title+"*")+"%0A";for(const [k,v] of data.entries()){if(k!==""){msg+=encodeURIComponent(k+": "+v)+"%0A"}}const url="https://wa.me/"+phone+"?text="+msg;const w=window.open(url,"_blank");if(w){try{w.opener=null}catch(_){}}else{window.location.href=url}}
+document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();sendForm(e.target,"DEMANDE DE DEVIS")});
+document.getElementById("artistForm").addEventListener("submit",e=>{e.preventDefault();sendForm(e.target,"CANDIDATURE ARTISTE")});
+document.getElementById("year").textContent=new Date().getFullYear();
+
+/* Menu de navigation */
+const header=document.getElementById("siteHeader"),nav=document.getElementById("navlinks"),menuBtn=document.getElementById("menuBtn");
+let lang="fr";
+function setMenu(open){nav.classList.toggle("open",open);menuBtn.setAttribute("aria-expanded",open?"true":"false");menuBtn.setAttribute("aria-label",open?(lang==="fr"?"Fermer le menu":"Close menu"):(lang==="fr"?"Ouvrir le menu":"Open menu"));document.body.classList.toggle("menu-open",open);updateFab()}
+menuBtn.addEventListener("click",e=>{e.stopPropagation();setMenu(!nav.classList.contains("open"))});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+document.addEventListener("click",e=>{if(nav.classList.contains("open")&&!header.contains(e.target))setMenu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){setMenu(false);menuBtn.focus()}});
+window.addEventListener("resize",()=>{if(window.innerWidth>960&&nav.classList.contains("open"))setMenu(false)});
+
+/* Langue FR / EN : ne remplace que les éléments texte (les champs des formulaires restent intacts) */
+const langBtn=document.getElementById("langBtn");
+function applyLang(l){lang=l;document.documentElement.lang=l;langBtn.textContent=l==="fr"?"EN":"FR";langBtn.setAttribute("aria-label",l==="fr"?"Switch to English":"Passer en français");document.querySelectorAll("[data-fr][data-en]").forEach(el=>{el.textContent=el.dataset[l]});document.querySelectorAll("[data-fr-ph][data-en-ph]").forEach(el=>{el.placeholder=el.dataset[l+"Ph"]});setMenu(nav.classList.contains("open"));try{localStorage.setItem("tscore-lang",l)}catch(_){}}
+langBtn.addEventListener("click",()=>applyLang(lang==="fr"?"en":"fr"));
+try{if(localStorage.getItem("tscore-lang")==="en")applyLang("en")}catch(_){}
+
+/* En-tête : ombre au défilement + lien actif */
+const onScrollHeader=()=>header.classList.toggle("scrolled",window.scrollY>10);
+onScrollHeader();window.addEventListener("scroll",onScrollHeader,{passive:true});
+const navLinks=[...nav.querySelectorAll('a[href^="#"]:not(.nav-cta)')];
+if("IntersectionObserver" in window){
+  const spy=new IntersectionObserver(entries=>{entries.forEach(en=>{if(en.isIntersecting){navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id))}})},{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("main section[id]").forEach(s=>spy.observe(s));
+  const rv=new IntersectionObserver(entries=>{entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");rv.unobserve(en.target)}})},{rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".reveal").forEach(el=>rv.observe(el));
+}else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"))}
+
+/* Bouton WhatsApp flottant : se retire au-dessus des formulaires, du contact et du pied de page,
+   pendant la saisie, quand le menu est ouvert et pendant le défilement vers le bas */
+function updateFab(){const hide=zones.size>0||typing||scrollingDown||document.body.classList.contains("menu-open");fab.classList.toggle("is-hidden",hide);fab.setAttribute("aria-hidden",hide?"true":"false");fab.tabIndex=hide?-1:0}
+if("IntersectionObserver" in window){
+  const zo=new IntersectionObserver(entries=>{entries.forEach(en=>{en.isIntersecting?zones.add(en.target):zones.delete(en.target)});updateFab()});
+  ["artistForm","contact","siteFooter"].forEach(id=>{const el=document.getElementById(id);if(el)zo.observe(el)});
+}
+document.addEventListener("focusin",e=>{if(e.target.matches("input,select,textarea")){typing=true;updateFab()}});
+document.addEventListener("focusout",e=>{if(e.target.matches("input,select,textarea")){typing=false;updateFab()}});
+window.addEventListener("scroll",()=>{const y=window.scrollY;if(y>lastY+8&&y>120){if(!scrollingDown){scrollingDown=true;updateFab()}}else if(y<lastY-8&&scrollingDown){scrollingDown=false;updateFab()}lastY=y;clearTimeout(idle);idle=setTimeout(()=>{if(scrollingDown){scrollingDown=false;updateFab()}},700)},{passive:true});
+updateFab();
+</script>
+</body></html>
